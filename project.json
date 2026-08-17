@@ -1,0 +1,17 @@
+{
+  "number": 489,
+  "name": "davinci-edit-explorer",
+  "title": "DaVinci Edit Explorer",
+  "niche": "short explainer edit plan",
+  "target_user": "video editors",
+  "primary_skill": "DaVinci Resolve",
+  "secondary_skills": "Explorer, validation, documentation, privacy-aware sample data",
+  "stack": "design",
+  "kind": "design",
+  "workflow": "search, filter, and inspect relationships in a domain dataset for short explainer edit plan.",
+  "input_data": "safe catalog or graph records",
+  "expected_output": "interactive explorer and selected detail",
+  "uniqueness": "Domain davinci-edit addresses short explainer edit plan; workflow explorer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 49,
+  "workflow_index": 9
+}
